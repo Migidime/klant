@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("versie-beheer_kassa")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+52d3f0420362465563ab8e5f10391073f1b65936")]
 [assembly: System.Reflection.AssemblyProductAttribute("versie-beheer_kassa")]
 [assembly: System.Reflection.AssemblyTitleAttribute("versie-beheer_kassa")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
